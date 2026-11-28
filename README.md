@@ -131,7 +131,7 @@ An academic project focused on developing a system for managing carpentry produc
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=orlandofierros1824-arch&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=orlandofierros1824-arch&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Annglez-arch&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
 <p align="center">
