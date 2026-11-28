@@ -1,7 +1,8 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=8B60E1&center=true&vCenter=true&width=435&lines=Hello%2C+welcome+to+my+github+profile.)](https://git.io/typing-svg)
+<div align="center">
 
-<h3 align="center"> ⌞Angel Alberto Gonzalez Flores⌝</h3>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&pause=1000&color=8B60E1&center=true&vCenter=true&width=435&lines=Hello%2C+welcome+to+my+github+profile.)](https://git.io/typing-svg)
 
+<h3>⌞ Angel Alberto Gonzalez Flores ⌝</h3>
 <p align="center">
   𖥔 Software Developer &nbsp; | &nbsp; ✦ Computer Engineering Student
   <br>
@@ -28,21 +29,22 @@
 ⠀⠀⠀⢀⢴⠕⣋⠝⠕⠐⠀⠔⠉⠀⠀⠀⠀⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠁⠉⠁⠁⠁⠁⠈⠀⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⢀⣠⠁⠈⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 </pre>
+</div>
 
-𖥔 About Me
+// 𖥔  About Me
   
 I'm a Computer Engineering student at the University of Guadalajara, interested in software development, web technologies, databases, and cloud computing.
 I enjoy developing projects that solve real-world problems, learning new technologies, and improving my programming skills through practical experience.
 
-🎓 - Currently studying Computer Engineering.
+╰┈➤ Currently studying Computer Engineering.
 
-💻 - Interested in Full Stack Development.
+╰┈➤ Interested in Full Stack Development.
 
-🌐 - Exploring web development and cloud technologies.
+╰┈➤ Exploring web development and cloud technologies.
 
-🗄️ - Learning about database design and management.
+╰┈➤ Learning about database design and management.
 
-🚀 - Always looking to improve my technical skills.
+╰┈➤ Always looking to improve my technical skills.
 
 🧑‍💻 Programming Languages
 
@@ -105,37 +107,60 @@ AI-powered tools I use to support my learning, research, and development workflo
   <img src="https://img.shields.io/badge/GitHub_Copilot-8957E5?style=for-the-badge&logo=githubcopilot&logoColor=white" />
 </p>
 
-🚀 Featured Projects
 
-📦 Paper System LP
+<sub><code>// PROJECTS</code></sub>
 
-Web-based Inventory Management System
+## Selected <i>projects</i>
 
-A web application designed to manage and control stationery inventory, including product registration, inventory queries, and low-stock alerts.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><code>// WEB APP</code></sub><br>
+      <h3>Paper System LP</h3>
+      Inventory management for stationery: product registration, stock queries and low-stock alerts.<br><br>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>MySQL</code><br><br>
+      <a href="#">demo →</a> &nbsp;·&nbsp; <a href="#">repo →</a>
+    </td>
+    <td width="50%" valign="top">
+      <sub><code>// GAME</code></sub><br>
+      <h3>Snake Game</h3>
+      Classic Snake built in C++, focused on programming logic and core development concepts.<br><br>
+      <code>C++</code><br><br>
+      <a href="#">repo →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><code>// ACADEMIC</code></sub><br>
+      <h3>CarpentVR</h3>
+      System to manage carpentry products, projects and services.<br><br>
+      <code>Academic project</code><br><br>
+      <a href="#">repo →</a>
+    </td>
+    <td width="50%" valign="top">
+      <sub><code>// MORE</code></sub><br>
+      <h3>All repositories</h3>
+      Everything else I'm building and learning with.<br><br>
+      <code>GitHub</code><br><br>
+      <a href="https://github.com/Annglez-arch?tab=repositories">ver →</a>
+    </td>
+  </tr>
+</table>
 
-Technologies: HTML, CSS, JavaScript, MySQL.
+<br>
 
-🔗 Live Demo
+<sub><code>// STATS</code></sub>
 
-🔗 GitHub Repository
-
-🐍 Snake Game (C++)
-
-A classic Snake game developed using C++, focused on programming logic and fundamental development concepts.
-
-🪵 CarpentVR
-
-An academic project focused on developing a system for managing carpentry products, projects, and services.
-
-📊 GitHub Statistics
+## GitHub <i>activity</i>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=orlandofierros1824-arch&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Annglez-arch&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Annglez&show_icons=true&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=8B60E1&icon_color=8B60E1&text_color=c9d1d9" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Annglez&layout=compact&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=8B60E1&text_color=c9d1d9" height="165" />
 </p>
 
+<br>
+
 <p align="center">
-  <i>"Always learning, always building, always improving."</i>
-  <br><br>
-  Thanks for visiting my profile! ⭐
+  <sub><i>"Always learning, always building, always improving."</i></sub>
 </p>
+
