@@ -8,6 +8,20 @@
   <br>
  | &nbsp; ⏾ Guadalajara, Jalisco | &nbsp; ☀︎  México
 </p>
+ <p align="center">
+  <a href="mailto:TU-CORREO@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Gmail">
+  </a>
+   <a href="https://www.linkedin.com/in/TU-PERFIL/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn">
+  </a>
+  <a href="https://profile.indeed.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Indeed-003A9B?style=for-the-badge&logo=indeed&logoColor=white" height="28" alt="Indeed">
+  </a>
+  <a href="CV_Angel_Alberto.pdf">
+    <img src="https://img.shields.io/badge/Curriculum_Vitae-Download_CV-B31B1B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" height="28" alt="Curriculum Vitae">
+  </a>
+</p>
 
 <pre align="center">
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
@@ -31,21 +45,24 @@
 </pre>
 </div>
 
-// 𖥔  About Me
+## 𖥔  About Me
   
 I'm a Computer Engineering student at the University of Guadalajara, interested in software development, web technologies, databases, and cloud computing.
 I enjoy developing projects that solve real-world problems, learning new technologies, and improving my programming skills through practical experience.
 
-╰┈➤ Currently studying Computer Engineering.
+⫸ Currently studying Computer Engineering.
 
-╰┈➤ Interested in Full Stack Development.
+⫸ Interested in Full Stack Development.
 
-╰┈➤ Exploring web development and cloud technologies.
+⫸ Exploring web development and cloud technologies.
 
-╰┈➤ Learning about database design and management.
+⫸ Learning about database design and management.
 
-╰┈➤ Always looking to improve my technical skills.
-## Tech Stack & Skills
+⫸ Always looking to improve my technical skills.
+
+<p align="center"> <img width="480" height="480" alt="giphyeye" src="https://github.com/user-attachments/assets/8616f859-a271-4643-b36f-0c62b7d1f99c" /> </p>
+
+## 𖥔 Tech Stack & Skills
 
 <table>
   <tr>
@@ -160,6 +177,7 @@ I enjoy developing projects that solve real-world problems, learning new technol
 
 <br>
 
+<p align="center"><img width="480" height="480" alt="giphy" src="https://github.com/user-attachments/assets/20f50e78-4a16-4b54-aa60-91715a365b81" /></p>
 <p align="center">
   <sub><i>"Always learning, always building, always improving."</i></sub>
 </p>
