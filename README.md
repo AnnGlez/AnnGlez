@@ -9,17 +9,17 @@
  | &nbsp; ⏾ Guadalajara, Jalisco | &nbsp; ☀︎  México
 </p>
  <p align="center">
-  <a href="mailto:TU-CORREO@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Gmail">
+  <a href="mailto:gonzalezflores.angelalberto@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="25" alt="Gmail">
   </a>
    <a href="https://www.linkedin.com/in/TU-PERFIL/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="25" alt="LinkedIn">
   </a>
   <a href="https://profile.indeed.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Indeed-003A9B?style=for-the-badge&logo=indeed&logoColor=white" height="28" alt="Indeed">
+    <img src="https://img.shields.io/badge/Indeed-003A9B?style=for-the-badge&logo=indeed&logoColor=white" height="25" alt="Indeed">
   </a>
   <a href="CV_Angel_Alberto.pdf">
-    <img src="https://img.shields.io/badge/Curriculum_Vitae-Download_CV-B31B1B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" height="28" alt="Curriculum Vitae">
+    <img src="https://img.shields.io/badge/Curriculum_Vitae-Download_CV-B31B1B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" height="25" alt="Curriculum Vitae">
   </a>
 </p>
 
