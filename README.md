@@ -82,7 +82,7 @@ I'm a Computer Engineering student at the University of Guadalajara, interested 
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white">
       <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white">
       <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB">
-      <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=html5&logo=figma&logoColor=white">
+      <![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
     </td>
   </tr>
   <tr>
