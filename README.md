@@ -45,67 +45,67 @@ I enjoy developing projects that solve real-world problems, learning new technol
 ╰┈➤ Learning about database design and management.
 
 ╰┈➤ Always looking to improve my technical skills.
+## Tech Stack & Skills
 
-🧑‍💻 Programming Languages
+<table>
+  <tr>
+    <td align="center"><b>Programming Languages </b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
+      <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white">
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black">
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Frontend Development</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white">
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white">
+      <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend & Databases</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white">
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white">
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Development Tools</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white">
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white">
+      <img src="https://img.shields.io/badge/Packet_Tracer-1BA0D7?style=flat&logo=cisco&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>AI Tools</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=flat&logo=openai&logoColor=white">
+      <img src="https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white">
+      <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat&logo=deepseek&logoColor=white">
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white">
+      <img src="https://img.shields.io/badge/GitHub_Copilot-8957E5?style=flat&logo=githubcopilot&logoColor=white">
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🌐 Cisco Networking Academy
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cisco-Networking_Academy-049FD9?style=flat&logo=cisco&logoColor=white">
 </p>
 
-🛠️ Technologies & Tools
+**Areas of Interest:** Networking · Infrastructure · Cybersecurity
 
-Frontend Development
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-</p>
-
-Backend & Databases
-
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-</p>
-
-Development Tools
-
-<p>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
-</p>
-
-🌐 Cisco Networking Academy
-
-Interested in networking, infrastructure, and cybersecurity.
-
-<p>
-  <img src="https://img.shields.io/badge/Cisco-Networking_Academy-049FD9?style=for-the-badge&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/Networking-Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white" />
-</p>
-
-Courses & Certifications:
-
-[Add your completed Cisco courses or certifications here]
-
-🤖 AI Tools
-
-AI-powered tools I use to support my learning, research, and development workflow.
-
-<p>
-  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
-  <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Copilot-8957E5?style=for-the-badge&logo=githubcopilot&logoColor=white" />
-</p>
+**Courses & Certifications:**
+- Add your completed Cisco courses and certifications here.
 
 
 <sub><code>// PROJECTS</code></sub>
