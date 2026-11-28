@@ -60,7 +60,7 @@ I enjoy developing projects that solve real-world problems, learning new technol
 
 ⫸ Always looking to improve my technical skills.
 
-<p align="center"> <img width="480" height="480" alt="giphyeye" src="https://github.com/user-attachments/assets/8616f859-a271-4643-b36f-0c62b7d1f99c" width="50", height="50"/> </p>
+<p align="center"> <img width="140" height="140" alt="giphyeye" src="https://github.com/user-attachments/assets/8616f859-a271-4643-b36f-0c62b7d1f99c"/> </p>
 
 ## 𖥔 Tech Stack & Skills
 
@@ -177,7 +177,7 @@ I enjoy developing projects that solve real-world problems, learning new technol
 
 <br>
 
-<p align="center"><img width="480" height="480" alt="giphy" src="https://github.com/user-attachments/assets/20f50e78-4a16-4b54-aa60-91715a365b81" /></p>
+<p align="center"><img width="380" height="380" alt="giphy" src="https://github.com/user-attachments/assets/20f50e78-4a16-4b54-aa60-91715a365b81" /></p>
 <p align="center">
   <sub><i>"Always learning, always building, always improving."</i></sub>
 </p>
