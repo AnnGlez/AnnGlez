@@ -170,24 +170,21 @@ I'm a Computer Engineering student at the University of Guadalajara, interested 
       <h3>All repositories</h3>
       Everything else I'm building and learning with.<br><br>
       <code>GitHub</code><br><br>
-      <a href="https://github.com/Annglez-arch?tab=repositories">ver →</a>
+      <a href="https://github.com/Annglez?tab=repositories">Take a look →</a>
     </td>
   </tr>
 </table>
 
 <br>
-
 ## 𖥔 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Annglez&show_icons=true&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=8B60E1&icon_color=8B60E1&text_color=c9d1d9" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Annglez&layout=compact&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=8B60E1&text_color=c9d1d9" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AnnGlez&show_icons=true&hide_border=false&bg_color=262424&border_color=3d3a3a&title_color=ffffff&text_color=bdbdbd&icon_color=9e9e9e&ring_color=ffffff" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnnGlez&layout=compact&langs_count=8&size_weight=0&count_weight=1&hide_border=false&bg_color=262424&border_color=3d3a3a&title_color=ffffff&text_color=bdbdbd" height="165" />
 </p>
-
 <br>
 
-<p align="center"><img width="380" height="380" alt="giphy" src="https://github.com/user-attachments/assets/20f50e78-4a16-4b54-aa60-91715a365b81" /></p>
+<p align="center"><img width="280" height="280" alt="giphy" src="https://github.com/user-attachments/assets/20f50e78-4a16-4b54-aa60-91715a365b81" /></p>
 <p align="center">
   <sub><i>"Always learning, always building, always improving."</i></sub>
 </p>
-
