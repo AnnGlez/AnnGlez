@@ -46,21 +46,23 @@
 </div>
 
 ## 𖥔  About Me
-  
-I'm a Computer Engineering student at the University of Guadalajara, interested in software development, web technologies, databases, and cloud computing.
-I enjoy developing projects that solve real-world problems, learning new technologies, and improving my programming skills through practical experience.
 
-⫸ Currently studying Computer Engineering.
+I'm a Computer Engineering student at the University of Guadalajara, interested in software development, web technologies, databases, and cloud computing. I enjoy developing projects that solve real-world problems, learning new technologies, and improving my programming skills through practical experience.
 
-⫸ Interested in Full Stack Development.
-
-⫸ Exploring web development and cloud technologies.
-
-⫸ Learning about database design and management.
-
-⫸ Always looking to improve my technical skills.
-
-<p align="center"> <img width="140" height="140" alt="giphyeye" src="https://github.com/user-attachments/assets/8616f859-a271-4643-b36f-0c62b7d1f99c"/> </p>
+<table>
+  <tr>
+    <td valign="middle">
+      ⫸ Currently studying Computer Engineering.<br>
+      ⫸ Interested in Full Stack Development.<br>
+      ⫸ Exploring web development and cloud technologies.<br>
+      ⫸ Learning about database design and management.<br>
+      ⫸ Always looking to improve my technical skills.
+    </td>
+    <td align="center" valign="middle" width="180">
+      <img width="140" height="140" alt="giphyeye" src="https://github.com/user-attachments/assets/8616f859-a271-4643-b36f-0c62b7d1f99c"/>
+    </td>
+  </tr>
+</table>
 
 ## 𖥔 Tech Stack & Skills
 
@@ -113,22 +115,31 @@ I enjoy developing projects that solve real-world problems, learning new technol
 
 ---
 
-## 🌐 Cisco Networking Academy
+## 𖥔  Cisco Networking Academy
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Cisco-Networking_Academy-049FD9?style=flat&logo=cisco&logoColor=white">
-</p>
+<img src="https://img.shields.io/badge/Cisco-Networking_Academy-049FD9?style=flat-square&logo=cisco&logoColor=white" />
 
-**Areas of Interest:** Networking · Infrastructure · Cybersecurity
+**Areas of interest:** Networking · Infrastructure · Cybersecurity
 
-**Courses & Certifications:**
-- Add your completed Cisco courses and certifications here.
+<table>
+  <tr>
+    <td align="center" valign="middle" width="140">
+      <a href="https://www.credly.com/badges/2eb90174-b4de-47d8-aafe-0e33842ce5e4/public_url">
+        <img width="100" height="100" alt="Junior Cybersecurity Analyst badge" src="https://github.com/user-attachments/assets/4624c93e-5798-4311-b3b7-2d58c5a02761" />
+      </a>
+    </td>
+    <td valign="middle">
+      <sub><code>// CERTIFICATION</code></sub><br>
+      <b>Junior Cybersecurity Analyst Career Path</b><br>
+      Cisco Networking Academy<br><br>
+      <a href="https://www.credly.com/badges/2eb90174-b4de-47d8-aafe-0e33842ce5e4/public_url">Badge (Credly) →</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/user-attachments/files/35556579/JuniorCybersecurityAnalystUpdate20261128-20-qyr6vu.pdf">Certificate (PDF) →</a>
+    </td>
+  </tr>
+</table>
 
-
-<sub><code>// PROJECTS</code></sub>
-
-## Selected <i>projects</i>
-
+## 𖥔 project activity
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -136,14 +147,14 @@ I enjoy developing projects that solve real-world problems, learning new technol
       <h3>Paper System LP</h3>
       Inventory management for stationery: product registration, stock queries and low-stock alerts.<br><br>
       <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>MySQL</code><br><br>
-      <a href="#">demo →</a> &nbsp;·&nbsp; <a href="#">repo →</a>
+      <a href="https://paper-system-lp.onrender.com/">Demo →</a> &nbsp;·&nbsp; <a href="https://github.com/orlandofierros1824-arch/Paper-System-LP">repository  →</a>
     </td>
     <td width="50%" valign="top">
       <sub><code>// GAME</code></sub><br>
       <h3>Snake Game</h3>
       Classic Snake built in C++, focused on programming logic and core development concepts.<br><br>
       <code>C++</code><br><br>
-      <a href="#">repo →</a>
+      <a href="https://github.com/AnnGlez/Proyecto_Final_Estructura_de_datos">repository →</a>
     </td>
   </tr>
   <tr>
@@ -166,9 +177,7 @@ I enjoy developing projects that solve real-world problems, learning new technol
 
 <br>
 
-<sub><code>// STATS</code></sub>
-
-## GitHub <i>activity</i>
+## 𖥔 GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Annglez&show_icons=true&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=8B60E1&icon_color=8B60E1&text_color=c9d1d9" height="165" />
