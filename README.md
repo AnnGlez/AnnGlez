@@ -12,7 +12,7 @@
   <a href="mailto:gonzalezflores.angelalberto@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="25" alt="Gmail">
   </a>
-   <a href="https://www.linkedin.com/in/TU-PERFIL/" target="_blank">
+   <a href="[https://www.linkedin.com/in/TU-PERFIL/](https://www.linkedin.com/in/angel-gonzalez-flores-126a1b458/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B55cRTwRsRkK%2F0ewcp7NVzQ%3D%3D)" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="25" alt="LinkedIn">
   </a>
   <a href="https://profile.indeed.com/" target="_blank">
