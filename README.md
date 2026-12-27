@@ -1,7 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&pause=1000&color=8B60E1&center=true&vCenter=true&width=435&lines=Hello%2C+welcome+to+my+github+profile.)](https://git.io/typing-svg)
-
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&pause=1000&color=8B60E1&center=true&vCenter=true&width=435&lines=Hello%2C+welcome+to+my+github+profile.)
 <h3>⌞ Angel Alberto Gonzalez Flores ⌝</h3>
 <p align="center">
   𖥔 Software Developer &nbsp; | &nbsp; ✦ Computer Engineering Student
@@ -18,9 +17,12 @@
   <a href="https://profile.indeed.com/" target="_blank">
     <img src="https://img.shields.io/badge/Indeed-003A9B?style=for-the-badge&logo=indeed&logoColor=white" height="25" alt="Indeed">
   </a>
-  <a href="CV_Angel_Alberto.pdf">
-    <img src="https://img.shields.io/badge/Curriculum_Vitae-Download_CV-B31B1B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" height="25" alt="Curriculum Vitae">
-  </a>
+<a href="./CV_Angel_Alberto.pdf" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Curriculum_Vitae-View_CV-263B50?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" height="25" alt="View Curriculum Vitae">
+</a>
+<a href="./CV_Angel_Alberto.pdf" download="CV_Angel_Alberto.pdf">
+  <img src="https://img.shields.io/badge/Curriculum_Vitae-Download_CV-B31B1B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" height="25" alt="Download Curriculum Vitae">
+</a>
 </p>
 
 <pre align="center">
