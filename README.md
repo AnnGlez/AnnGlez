@@ -17,12 +17,9 @@
   <a href="https://profile.indeed.com/" target="_blank">
     <img src="https://img.shields.io/badge/Indeed-003A9B?style=for-the-badge&logo=indeed&logoColor=white" height="25" alt="Indeed">
   </a>
-<a href="./CV_Angel_Alberto.pdf" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Curriculum_Vitae-View_CV-263B50?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" height="25" alt="View Curriculum Vitae">
-</a>
-<a href="./CV_Angel_Alberto.pdf" download="CV_Angel_Alberto.pdf">
-  <img src="https://img.shields.io/badge/Curriculum_Vitae-Download_CV-B31B1B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" height="25" alt="Download Curriculum Vitae">
-</a>
+<a href="./CV_Angel_Alberto.pdf" target="_blank" rel="noopener noreferrer">VIEW CV</a>
+&nbsp;|&nbsp;
+<a href="./CV_Angel_Alberto.pdf" download="CV_Angel_Alberto.pdf">DOWNLOAD CV</a>
 </p>
 
 <pre align="center">
